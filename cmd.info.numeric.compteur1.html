@@ -206,7 +206,6 @@
     jeedom.cmd.addUpdateFunction('#id#', function(_options) {
       if (is_object(cmd = document.querySelector('.cmd[data-cmd_uid="#uid#"]'))) {
         let valeur = checkNumberDigits(_options.value, 7)
-         console.log('result : ' + valeur)
         for (let i = 0; i < valeur.length; i++) {
           cmd.querySelector('.state' + i + '_#uid# > svg > path').setAttribute('d', num_#uid#[valeur[i]])
         }
@@ -219,7 +218,6 @@
     if (is_object(cmd = document.querySelector('.cmd[data-cmd_uid="#uid#"]'))) {
 	  // affiche l'unité de l'index conso
       var unit_#uid# = "#unite#";
-      console.log(unit_#uid#.substr(1))
       if (unit_#uid#.length == 2 && is_numeric(unit_#uid#.substr(1))) {
         unit_#uid# = unit_#uid#[0] + '<sup>' + unit_#uid#[1] + '</sup>'
       }
@@ -227,6 +225,4 @@
       cmd.querySelector('.text_#uid#').innerHTML = texte_#uid#
     }
   </script>
-  
-
 </div>
